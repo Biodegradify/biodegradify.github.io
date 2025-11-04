@@ -2,38 +2,38 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
 import { Mail, Linkedin, Github } from "lucide-react";
-import teamMember1 from "@/assets/team-member-1.jpg";
-import teamMember2 from "@/assets/team-member-2.jpg";
-import teamMember3 from "@/assets/team-member-3.jpg";
+import teamMember1 from "@/assets/prady.png";
+import teamMember2 from "@/assets/soham.png";
+import teamMember3 from "@/assets/dhairya.png";
 
 const ContactPage = () => {
   const team = [
     {
-      name: "Alex Chen",
-      role: "Co-Founder & CEO",
+      name: "Pradyum Suda",
+      role: "Founder",
       image: teamMember1,
-      bio: "Junior at Lincoln High. Passionate about environmental science and entrepreneurship. Started Biodegradify after seeing the plastic waste problem firsthand at local restaurants.",
-      email: "alex@biodegradify.org",
+      bio: "Junior at JP Stevens High School, Pradyum is our buisnessman. He is passionate about merging his love for the environment with his knack for business.",
+      email: "sudapradyum2008@gmail.com",
       linkedin: "https://linkedin.com",
       github: "https://github.com",
     },
     {
-      name: "Maya Patel",
-      role: "Co-Founder & COO",
+      name: "Soham Aggarwal",
+      role: "Co-Founder",
       image: teamMember2,
       bio: "Senior at Lincoln High. Leads operations and restaurant partnerships. Previously organized school-wide sustainability initiatives that diverted 500+ lbs of waste from landfills.",
-      email: "maya@biodegradify.org",
+      email: "aggarwalsoham2008@gmail.com",
       linkedin: "https://linkedin.com",
       github: "https://github.com",
     },
     {
-      name: "Jordan Williams",
-      role: "Head of Logistics",
+      name: "Dhairya Sarvaiya",
+      role: "Web-Developer and Logistics Manager",
       image: teamMember3,
-      bio: "Junior at Lincoln High. Manages supply chain and delivery operations. Built custom route optimization software that reduced our carbon footprint by 30%.",
-      email: "jordan@biodegradify.org",
-      linkedin: "https://linkedin.com",
-      github: "https://github.com",
+      bio: "Junior at Lincoln High. Manages supply chain and delivery operations. Built custom route optimization software that restaurants used to track their waste.",
+      email: "dhairyasarvaiya455@gmail.com",
+      linkedin: "https://www.linkedin.com/in/dhairya-sarvaiya-56605934a/",
+      github: "https://github.com/Byte717",
     },
   ];
 

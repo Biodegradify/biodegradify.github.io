@@ -5,9 +5,9 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Mail, MapPin, Phone, Send, Users, Award, Heart } from "lucide-react";
 import { toast } from "sonner";
-import teamMember1 from "@/assets/team-member-1.jpg";
-import teamMember2 from "@/assets/team-member-2.jpg";
-import teamMember3 from "@/assets/team-member-3.jpg";
+import teamMember1 from "@/assets/prady.png";
+import teamMember2 from "@/assets/soham.png";
+import teamMember3 from "@/assets/dhairya.png";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -19,26 +19,32 @@ const Contact = () => {
 
   const teamMembers = [
     {
-      name: "Alex Chen",
-      role: "Founder & CEO",
+      name: "Pradyum Suda",
+      role: "Founder",
       image: teamMember1,
-      bio: "Environmental science graduate passionate about sustainable solutions. Started Biodegradify after witnessing the plastic waste crisis in local restaurants.",
-      expertise: "Sustainability Strategy"
+      bio: "Junior at JP Stevens High School, Pradyum is our buisnessman. He is passionate about merging his love for the environment with his knack for business.",
+      email: "sudapradyum2008@gmail.com",
+      linkedin: "https://linkedin.com",
+      github: "https://github.com",
     },
     {
-      name: "Sarah Martinez",
-      role: "Head of Operations",
+      name: "Soham Aggarwal",
+      role: "Co-Founder",
       image: teamMember2,
-      bio: "Business operations expert with 5+ years in sustainable packaging. Ensures our solutions are both eco-friendly and cost-effective for partners.",
-      expertise: "Operations & Logistics"
+      bio: "Senior at Lincoln High. Leads operations and restaurant partnerships. Previously organized school-wide sustainability initiatives that diverted 500+ lbs of waste from landfills.",
+      email: "aggarwalsoham2008@gmail.com",
+      linkedin: "https://linkedin.com",
+      github: "https://github.com",
     },
     {
-      name: "Dr. Michael Park",
-      role: "Chief Technology Officer",
+      name: "Dhairya Sarvaiya",
+      role: "Web-Developer and Logistics Manager",
       image: teamMember3,
-      bio: "Materials science PhD focused on biodegradable polymers. Leads our R&D team in developing next-generation sustainable packaging materials.",
-      expertise: "Materials Science"
-    }
+      bio: "Junior at Lincoln High. Manages supply chain and delivery operations. Built custom route optimization software that restaurants used to track their waste.",
+      email: "dhairyasarvaiya455@gmail.com",
+      linkedin: "https://www.linkedin.com/in/dhairya-sarvaiya-56605934a/",
+      github: "https://github.com/Byte717",
+    },
   ];
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
